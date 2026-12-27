@@ -1,4 +1,4 @@
-VOICE: hi-IN-SwaraNeural
+VOICE: hi-IN-MadhurNeural
 MUSIC:
 ---
 IMAGE: Cinematic digital illustration of a lone astronaut floating before a gigantic black hole, a glowing orange accretion disk bending around its pitch-black shadow, deep space, dramatic rim lighting, 16:9, no text
