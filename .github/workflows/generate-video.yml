@@ -32,3 +32,36 @@ jobs:
 
       - name: Install ffmpeg
         run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Determine script path
+        id: pick
+        env:
+          INPUT_SCRIPT_PATH: ${{ github.event.inputs.script_path }}
+        run: |
+          RAW="${INPUT_SCRIPT_PATH:-scripts/example_script.txt}"
+
+          if [ ! -f "$RAW" ]; then
+            echo "::error::Script file not found: $RAW"
+            exit 1
+          fi
+
+          echo "path=$RAW" >> "$GITHUB_OUTPUT"
+
+      - name: Generate video
+        env:
+          VOICE: ${{ github.event.inputs.voice }}
+        run: |
+          if [ -n "$VOICE" ]; then
+            python generate_video.py --script "${{ steps.pick.outputs.path }}" --out output/final_video.mp4 --voice "$VOICE"
+          else
+            python generate_video.py --script "${{ steps.pick.outputs.path }}" --out output/final_video.mp4
+          fi
+
+      - name: Upload video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: output/final_video.mp4
+          retention-days: 14
