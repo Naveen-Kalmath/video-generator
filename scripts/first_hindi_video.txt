@@ -1,0 +1,64 @@
+VOICE: hi-IN-MadhurNeural
+MUSIC:
+IMAGE: Cinematic digital illustration of a lone astronaut floating before a gigantic black hole, a glowing orange accretion disk bending around its pitch-black shadow, deep space, dramatic rim lighting, 16:9, no text
+सोचिए, आप अंतरिक्ष में अकेले तैर रहे हैं। सामने एक ऐसा अँधेरा है, जिससे रोशनी भी वापस नहीं लौटती। एक कदम और... और फिर आप बाहर की दुनिया को कभी कोई संदेश नहीं भेज पाएँगे। आखिर उस अँधेरे के भीतर होता क्या है?
+IMAGE: Cinematic illustrated view of the Milky Way with a tiny glowing spacecraft heading toward a mysterious dark spot near the galactic center, rich blue and gold nebulae, sense of suspense, 16:9, no text
+आज हम एक ऐसे सफ़र पर चलेंगे, जहाँ समय धीमा पड़ता दिखता है, शरीर धागे की तरह खिंच सकता है, और भौतिकी के हमारे सबसे अच्छे नियम भी आख़िर में जवाब देने लगते हैं। तैयार हो जाइए, ब्लैक होल के भीतर उतरने के लिए।
+IMAGE: Illustrated cosmic scene of a black sphere warping the starlight behind it into curved arcs and rings, a small beam of light spiraling inward, dark indigo background, 16:9, no text
+सबसे पहले समझिए कि ब्लैक होल कोई साधारण छेद नहीं है। यह अंतरिक्ष का वह इलाका है, जहाँ बहुत सारा द्रव्यमान इतनी कम जगह में सिमटा होता है कि उसका गुरुत्वाकर्षण रोशनी तक को बाहर नहीं निकलने देता।
+IMAGE: Enormous blue-white massive star with turbulent surface and a cutaway showing layered glowing core, fusion energy pushing outward while arrows of light suggest gravity pulling inward, painterly space art, 16:9, no text
+इसकी एक कहानी विशाल तारों से शुरू होती है। ऐसे तारे के भीतर दो ताकतों की लगातार लड़ाई चलती है। गुरुत्वाकर्षण उसे अंदर की ओर दबाता है, जबकि केंद्र में होने वाली नाभिकीय अभिक्रियाओं से पैदा दबाव उसे थामे रखता है।
+IMAGE: Dramatic supernova explosion, a massive star's outer layers bursting outward in fiery colors while its core collapses into a tiny dark point at the center, cinematic illustration, 16:9, no text
+लेकिन एक दिन ईंधन साथ छोड़ देता है। केंद्र अपने ही वज़न के नीचे ढह जाता है। कई बार बाहरी परतें भयानक सुपरनोवा विस्फोट में बिखर जाती हैं, और अगर बचा हुआ केंद्र काफ़ी भारी हो, तो वह ब्लैक होल बन जाता है।
+IMAGE: The familiar yellow Sun shown beside a small glowing white dwarf in a gentle timeline composition, calm cosmic background, soft warm light, educational cinematic illustration, 16:9, no text
+तो क्या हमारा सूरज भी एक दिन ब्लैक होल बनेगा? बिल्कुल नहीं। इसके लिए सूरज का द्रव्यमान बहुत कम है। अरबों साल बाद वह पहले फूलकर लाल दानव बनेगा, और अंत में एक छोटा, घना सफ़ेद बौना तारा रह जाएगा।
+IMAGE: Solar system where the Sun is replaced by a small black sphere with a faint lensing ring, Earth and planets continuing on their same orbital paths, cold dim lighting, 16:9, no text
+एक और चौंकाने वाली बात। अगर किसी जादू से सूरज की जगह उतने ही द्रव्यमान का ब्लैक होल रख दें, तो पृथ्वी उसमें खिंचकर नहीं गिरेगी। उसकी कक्षा लगभग वैसी ही रहेगी। हाँ, रोशनी और गर्मी न मिलने से जीवन संकट में पड़ जाएगा।
+IMAGE: Three black holes of very different sizes side by side, a small one, and a colossal one at the heart of a swirling galaxy, scale comparison with tiny stars, majestic space art, 16:9, no text
+ब्लैक होल अलग-अलग आकार के होते हैं। कुछ का द्रव्यमान कुछ सूरजों से लेकर दर्जनों सूरजों के बराबर होता है। और कुछ महादानव, लाखों से अरबों सूरजों जितने भारी होते हैं, जो अक्सर विशाल आकाशगंगाओं के केंद्र में बैठे मिलते हैं।
+IMAGE: The center of the Milky Way with stars racing in tight elliptical orbits around an invisible dark object, glowing dust clouds, dynamic motion trails, cinematic illustration, 16:9, no text
+हमारी अपनी आकाशगंगा के बीच में भी ऐसा एक दानव है, सैजिटेरियस ए स्टार। यह लगभग 40 लाख सूरजों जितना भारी है और हमसे करीब 27 हज़ार प्रकाश वर्ष दूर है। वैज्ञानिकों ने उसके आसपास घूमते तारों से उसके द्रव्यमान का पता लगाया।
+IMAGE: Global network of large radio telescope dishes on mountains, deserts and icy Antarctica linked by glowing lines, all aimed toward a glowing orange ring in the night sky, 16:9, no text
+पर जो दिखता ही नहीं, उसकी तस्वीर कैसे लें? इसके लिए दुनिया भर के रेडियो टेलीस्कोपों को जोड़कर पृथ्वी जितना बड़ा एक आभासी टेलीस्कोप बनाया गया। इसका नाम है इवेंट होराइज़न टेलीस्कोप। और फिर इतिहास रचा गया।
+IMAGE: A fuzzy glowing orange ring surrounding a dark central shadow, floating in black space, scientists silhouetted in awe in front of it, artistic illustration, 16:9, no text
+2019 में पहली बार एम 87 आकाशगंगा के ब्लैक होल की तस्वीर सामने आई, जो लगभग साढ़े पाँच करोड़ प्रकाश वर्ष दूर है। 2022 में हमारे सैजिटेरियस ए स्टार की तस्वीर भी आई। चमकते घेरे के बीच वह काली परछाईं साफ़ थी।
+IMAGE: Close view of a blazing swirling accretion disk of superheated gas spiraling around a black sphere, intense orange, white and blue plasma, lensed light bending over the top, 16:9, no text
+अब हमारा यान ब्लैक होल के पास पहुँच रहा है। यहाँ गैस और धूल का एक दहकता भँवर घूम रहा है, जिसे अक्रीशन डिस्क कहते हैं। रगड़ और दबाव से यह पदार्थ लाखों डिग्री तक गर्म होकर तेज़ एक्स-रे छोड़ सकता है।
+IMAGE: Thin luminous rings of light wrapping around a black sphere, photons shown as glowing trails looping multiple times before escaping, a small spaceship observing, surreal cinematic art, 16:9, no text
+और पास जाने पर रोशनी भी अजीब बर्ताव करने लगती है। गुरुत्वाकर्षण अंतरिक्ष और समय को इतना मोड़ देता है कि कुछ प्रकाश किरणें ब्लैक होल के चक्कर तक लगा लेती हैं। इस इलाके को फ़ोटॉन स्फ़ीयर कहा जाता है।
+IMAGE: A glowing translucent spherical boundary around total darkness, an astronaut's spacecraft hovering just outside it, a clear sense of a threshold, deep violet and black palette, 16:9, no text
+फिर आती है वह सीमा, जिसे इवेंट होराइज़न कहते हैं। यह कोई ठोस दीवार या ज़मीन नहीं है। यह बस वह रेखा है, जिसके पार से बाहर निकलने के लिए रोशनी से भी तेज़ चलना पड़ेगा, जो संभव नहीं है।
+IMAGE: Split composition with planet Earth shrunk to the size of a marble beside a tiny black sphere in a giant hand of starlight, scale concept, elegant cosmic illustration, 16:9, no text
+यह सीमा कितनी छोटी हो सकती है, ज़रा सुनिए। अगर पूरे सूरज को दबाकर ब्लैक होल बना पाते, तो इवेंट होराइज़न की त्रिज्या केवल लगभग 3 किलोमीटर होती। और पूरी पृथ्वी के लिए, एक सेंटीमीटर से भी कम।
+IMAGE: Two astronauts, one aboard a distant mother ship holding a glowing clock, the other in a small capsule falling toward a black hole with a second clock, dramatic contrast, 16:9, no text
+अब कल्पना कीजिए कि आपका दोस्त दूर यान में रुकता है, और आप ब्लैक होल की ओर गिरते हैं। दोनों के पास घड़ी है। आपको अपनी घड़ी बिल्कुल सामान्य लगेगी। लेकिन आपका दोस्त कुछ और ही देखेगा।
+IMAGE: A falling astronaut appearing frozen, stretched into fading red light at the edge of a black sphere, seen from a spaceship window in the foreground, emotional and eerie, 16:9, no text
+उसकी नज़र में आपकी घड़ी धीमी होती जाएगी। आपकी छवि लाल पड़ेगी, धुँधली होगी और सीमा के पास लगभग जम सी जाएगी। वह आपको कभी पार होते नहीं देख पाएगा। इसे गुरुत्वाकर्षण के कारण समय का फैलाव कहते हैं।
+IMAGE: First-person view from inside an astronaut helmet as the spacecraft glides across an invisible boundary, the starry sky distorting and curving ahead, calm yet ominous atmosphere, 16:9, no text
+लेकिन आपके लिए कहानी अलग है। अगर ब्लैक होल महादानव हो, तो सामान्य सापेक्षता के अनुसार इवेंट होराइज़न पार करते समय आपको शायद कोई झटका महसूस न हो। न कोई दीवार, न कोई चेतावनी। पर वापसी का रास्ता बंद हो चुका होगा।
+IMAGE: Artistic depiction of spacetime as glowing grid lines all flowing and funneling inward, a small spacecraft unable to turn back despite firing engines, abstract cinematic physics art, 16:9, no text
+अंदर जाकर आप इंजन कितना भी ज़ोर से चलाएँ, बाहर नहीं आ सकते। सरल शब्दों में, यहाँ अंतरिक्ष-समय इस तरह मुड़ा है कि केंद्र की ओर बढ़ना वैसा ही अटल है, जैसा हमारे लिए आने वाले कल की ओर बढ़ना।
+IMAGE: An astronaut being gently elongated from head to toe like glowing threads pulled toward a dark center, non-graphic, stylized swirling light, dramatic cinematic illustration, 16:9, no text
+फिर शुरू होता है खिंचाव। अगर आप पैरों के बल गिर रहे हैं, तो पैरों पर गुरुत्वाकर्षण सिर से ज़्यादा होगा। यह अंतर आपको लंबाई में खींचेगा और बगल से दबाएगा। वैज्ञानिक इसे मज़ाक में स्पेगेटीफिकेशन कहते हैं।
+IMAGE: Comparison scene of a small black hole stretching an object far outside its boundary, and a huge black hole letting a spacecraft pass inside intact, two panels blended seamlessly, 16:9, no text
+यहाँ आकार बहुत मायने रखता है। छोटे ब्लैक होल के पास यह खिंचाव सीमा तक पहुँचने से पहले ही जानलेवा हो जाता है। महादानव ब्लैक होल में आप सीमा पार कर सकते हैं, पर अंत से बच फिर भी नहीं सकते।
+IMAGE: Supercomputer-inspired visualization of a camera plunging into a giant black hole, the sky compressing into a bright shrinking circle, a glowing countdown feeling without numbers, 16:9, no text
+नासा के एक सुपरकंप्यूटर सिमुलेशन में लगभग 43 लाख सूरजों जितने भारी ब्लैक होल में गिरता कैमरा दिखाया गया। सीमा पार करने के बाद, ज्वारीय खिंचाव से नष्ट होने में उसे सिर्फ़ लगभग 13 सेकंड लगते।
+IMAGE: Abstract deep interior of a black hole, converging rivers of light vanishing into an infinitely small brilliant point surrounded by darkness, mysterious and awe-inspiring, 16:9, no text
+और सबसे भीतर क्या है? आइंस्टीन का सिद्धांत एक सिंगुलैरिटी की ओर इशारा करता है, जहाँ घनत्व और अंतरिक्ष-समय की वक्रता अनंत हो जाती है। घूमते ब्लैक होल में यह बिंदु की जगह छल्ले जैसी हो सकती है।
+IMAGE: A large chalkboard-like cosmic canvas where equations dissolve into swirling darkness, a thoughtful scientist silhouette facing the void, no readable writing, cinematic illustration, 16:9, no text
+पर यहाँ सावधानी ज़रूरी है। अनंत का आना अक्सर यह बताता है कि हमारा सिद्धांत अपनी सीमा पर पहुँच गया है। सच में वहाँ क्या है, कोई नहीं जानता। इसके लिए शायद क्वांटम गुरुत्वाकर्षण के नए सिद्धांत की ज़रूरत होगी।
+IMAGE: Speculative dreamlike tunnel connecting a black hole to a distant bright region of another universe, faded and translucent to suggest it is only a theory, 16:9, no text
+आपने सुना होगा कि ब्लैक होल के पार दूसरा ब्रह्मांड या वर्महोल का रास्ता हो सकता है। गणित में ऐसे कुछ दिलचस्प विचार मौजूद हैं, लेकिन इसका कोई प्रमाण नहीं मिला है। अभी यह कल्पना और परिकल्पना का इलाका है।
+IMAGE: A black hole emitting a very faint shimmer of particles from its edge, slowly shrinking against an ancient dim universe, delicate cool blue glow, 16:9, no text
+तो क्या ब्लैक होल हमेशा रहेंगे? 1974 में स्टीफ़न हॉकिंग ने बताया कि क्वांटम प्रभावों के कारण वे बेहद हल्का विकिरण छोड़ सकते हैं, और बहुत धीरे-धीरे भाप की तरह मिट सकते हैं। यह विकिरण अभी तक सीधे देखा नहीं गया।
+IMAGE: An open glowing book dissolving into particles as it falls toward a black hole, pages turning into faint radiation drifting outward, poetic cosmic art, no readable text, 16:9
+यहीं से एक बड़ी पहेली पैदा होती है। अगर कोई किताब ब्लैक होल में गिरे और बाद में ब्लैक होल मिट जाए, तो किताब की जानकारी कहाँ गई? क्वांटम भौतिकी कहती है कि जानकारी नष्ट नहीं होनी चाहिए। बहस अब भी जारी है।
+IMAGE: Two black holes spiraling and merging, sending ripples across a glowing grid of spacetime toward a distant Earth with long laser detector arms, epic cinematic illustration, 16:9, no text
+लेकिन ब्रह्मांड हमें सुराग भी दे रहा है। 2015 में वैज्ञानिकों ने पहली बार दो ब्लैक होल के टकराने से उठी गुरुत्वाकर्षण तरंगें पकड़ीं। यानी अब हम ब्रह्मांड को सिर्फ़ देख नहीं रहे, उसकी थरथराहट भी सुन रहे हैं।
+IMAGE: Peaceful night view of Earth from space with a very distant tiny black hole marked only by its lensing effect, reassuring calm composition, 16:9, no text
+क्या हमें डरना चाहिए? फ़िलहाल नहीं। अब तक पुष्टि किए गए सबसे नज़दीकी ब्लैक होलों में गाया बीएच वन है, जो करीब 1560 प्रकाश वर्ष दूर है। वह पृथ्वी के लिए कोई खतरा नहीं है।
+IMAGE: A child and an adult on a hilltop looking up at a star-filled sky where a faint dark circle with a golden ring appears among the stars, warm hopeful mood, 16:9, no text
+तो ब्लैक होल के अंदर क्या होता है? सीमा तक का विज्ञान काफ़ी कुछ बताता है, वापसी असंभव है और भीतर खिंचाव बेरहम। पर सबसे गहरे केंद्र में एक ऐसा सवाल बैठा है, जिसका जवाब अभी इंसान के पास नहीं है।
+IMAGE: Grand final shot of a majestic black hole with a radiant accretion disk, a tiny human silhouette in the foreground reaching toward the light of distant galaxies, inspiring cinematic finale, 16:9, no text
+शायद यही विज्ञान की सबसे खूबसूरत बात है। हर अँधेरा हमें नया सवाल देता है, और हर सवाल नई रोशनी की ओर ले जाता है। हो सकता है, इस रहस्य को सुलझाने वाला इंसान आज यही वीडियो देख रहा हो... शायद आप।
